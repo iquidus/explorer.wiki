@@ -1,4 +1,4 @@
-### See it in action
+### Live Explorers - See it in action
 
 *  [Deutsche eMark](http://b.emark.tk/)
 *  [Vertcoin](http://explorer.vertcoin.info/)
