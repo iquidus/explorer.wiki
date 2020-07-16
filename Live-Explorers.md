@@ -10,4 +10,3 @@
 *  [Maxcoin Explorer 1](https://explorer.maxcoinproject.net/)
 *  [Litecoin Plus Explorer 1](http://explorer.litecoinplus.co/)
 *  [Okcash Blockchain Explorer](https://okcash.coinzen.pro/)
-*  [CMGCoin Explorer](https://explorer.cmgcoin.io/)
