@@ -1,0 +1,1 @@
+For extra Exchange market APIs see here: https://github.com/uaktags/iquidus-explorer-exchanges
