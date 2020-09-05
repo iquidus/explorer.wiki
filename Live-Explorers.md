@@ -11,3 +11,4 @@
 *  [Litecoin Plus Explorer 1](http://explorer.litecoinplus.co/)
 *  [Okcash Blockchain Explorer](https://okcash.coinzen.pro/)
 *  [AltMarketsCoin Explorer](http://altmco.in/)
+*  [Bitcoin Adult Explorer](http://explorer.bitcoin-adult.org/)
