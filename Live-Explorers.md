@@ -1,5 +1,6 @@
 ### Live Explorers - See it in action
 
+*  [Verus Coin](https://explorer.verus.io/)
 *  [Deutsche eMark](http://b.emark.tk/)
 *  [Vertcoin](http://explorer.vertcoin.info/)
 *  [TheHolyRogerCoin (ROGER) Explorer](https://explorer.theholyroger.com/)
