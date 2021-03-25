@@ -15,3 +15,4 @@
 *  [Bitcoin Adult Explorer](http://explorer.bitcoin-adult.org/)
 *  [Kemacoin Explorer](http://explorer.kema.io/)
 *  [Doichain Explorer](http://explorer.doichain.org/)
+*  [Polar Explorer](https://polarexplorer.hugophoenix.com/)
