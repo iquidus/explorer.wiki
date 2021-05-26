@@ -18,4 +18,4 @@
 *  [Doichain Explorer](http://explorer.doichain.org/)
 *  [Polar Explorer](https://polarexplorer.hugophoenix.com/)
 *  [Antimony Coin Explorer](http://wallet.antimonycoin.com:3001/)
-*  [UnelmaCoin Explorer](https://explore.unelmacoin.io/)
+*  [UnelmaCoin](https://explore.unelmacoin.io/)
