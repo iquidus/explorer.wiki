@@ -24,3 +24,4 @@
 *  [SelaCoin](https://selacoin.org/)
 *  [Ergon](https://explorer.ergon.network)
 *  [Lotus](https://explorer.givelotus.org/)
+*  [Avian](https://explorer-eu.avn.network/)
