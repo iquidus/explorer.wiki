@@ -1,6 +1,6 @@
 ### Live Explorers - See it in action
 
-*  [ARKO$ Coin] (http://159.203.20.62:3001/)
+*  [ARKO$](http://http://159.203.20.62:3001/)
 *  [Ledger Church (Digibyte - OP_RETURN)](http://ledger.church:3001/)
 *  [OpenBullet Coin](http://159.203.116.91:3001/)
 *  [ArrowChain](http://explorer.arrowchain.org/)
