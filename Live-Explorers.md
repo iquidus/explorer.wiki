@@ -1,5 +1,6 @@
 ### Live Explorers - See it in action
 
+*  [TORUS](https://explorer.torus.cc/)
 *  [ARKO$](http://159.203.20.62:3001/)
 *  [Ledger Church (Digibyte - OP_RETURN)](http://ledger.church:3001/)
 *  [OpenBullet Coin](http://159.203.116.91:3001/)
