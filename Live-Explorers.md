@@ -24,6 +24,7 @@
 *  [Antimony Coin Explorer](http://wallet.antimonycoin.com:3001/)
 *  [UnelmaCoin](https://explore.unelmacoin.io/)
 *  [SelaCoin](https://selacoin.org/)
+*  [Blackcoin Testnet Explorer](https://explorer.blackcoin.nl/)
 *  [Ergon](https://explorer.ergon.network)
 *  [Lotus](https://explorer.givelotus.org/)
 *  [Avian](https://explorer-eu.avn.network/)
