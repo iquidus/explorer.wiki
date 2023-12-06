@@ -28,3 +28,4 @@
 *  [Ergon](https://explorer.ergon.network)
 *  [Lotus](https://explorer.givelotus.org/)
 *  [Avian](https://explorer-eu.avn.network/)
+* [EthereumPOS](https://explorer.etherumposcoin.com/) 
