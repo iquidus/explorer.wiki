@@ -29,3 +29,4 @@
 *  [Lotus](https://explorer.givelotus.org/)
 *  [Avian](https://explorer-eu.avn.network/)
 * [EthereumPOS](https://explorer.etherumposcoin.com/) 
+* [Pinkcoin](https://pinkcoinexplorer.com/) 
